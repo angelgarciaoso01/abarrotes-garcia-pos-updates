@@ -5,7 +5,7 @@
   "versionCode": 600,
   "versionName": "0.6.0",
   "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.6.0/AGPOS-Android-stable.apk",
-  "sha256": "b22c80a2a9c360a4311bc1c927d262ab473c7f81f57891abcee7f6c4fed6de41",
+  "sha256": "0c55b7f4d4849ae5e3eed427c7158ee3064138f708a72d0f0fc99da2dffcf392",
   "size": 92706,
   "notes": "Actualización firmada de AG POS Android. Instalar solo con turno cerrado y autorización del dispositivo."
 }
