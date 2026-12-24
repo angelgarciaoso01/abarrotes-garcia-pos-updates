@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 800,
-  "versionName": "0.8.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.8.0/AGPOS-Android-stable.apk",
-  "sha256": "db6718d502116ff28185b62f312ea7590362c4eff3e5e47e4d0229e9d9751c53",
-  "size": 106038,
-  "notes": "Actualización firmada de AG POS Android. Instalar entre ventas, con HUB verificado y autorización local de Android."
+  "versionCode": 900,
+  "versionName": "0.9.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.9.0/AGPOS-Android-stable.apk",
+  "sha256": "2291906b02068a95ad6f6931b4da06d04adf8390f5a32e21831e4a09b23058c5",
+  "size": 111150,
+  "notes": "Actualización firmada de AG POS Android: recuperación de cobros y suspendidas, cantidades táctiles y cortes. Instalar entre ventas con autorización local."
 }
