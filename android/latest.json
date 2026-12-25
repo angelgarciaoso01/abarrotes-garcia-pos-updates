@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 1500,
-  "versionName": "0.15.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.15.0/AGPOS-Android-stable.apk",
-  "sha256": "e981d2a1d2236777ad769d0ec913b630ef4dc3f851e18882ec2bed3fc41b3c48",
-  "size": 133162,
-  "notes": "Actualización firmada de AG POS Android: inventario con búsqueda y escaneo, reservas y precios, ficha por presentación, conteo físico unificado, deshacer último escaneo y confirmación de saldo cero. Instalar entre ventas con autorización local."
+  "versionCode": 1600,
+  "versionName": "0.16.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.16.0/AGPOS-Android-stable.apk",
+  "sha256": "a8a7083782fccc4e805afaf696616b6bbccc77f8348c7bb5c24f3493227ba98f",
+  "size": 137674,
+  "notes": "Actualización firmada de AG POS Android: arqueo ciego de efectivo con controles táctiles de denominaciones, verificación del turno antes de enviar, validación exacta de confirmación y archivo local de cortes con conciliación y opción de compartir. Instalar entre ventas con autorización local."
 }
