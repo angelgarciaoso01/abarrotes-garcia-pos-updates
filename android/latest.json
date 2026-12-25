@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 1100,
-  "versionName": "0.11.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.11.0/AGPOS-Android-stable.apk",
-  "sha256": "0e2d6356ac1f6e5faed957421e54f5fdd8fdb73bce03e4128af195dc07c75db4",
-  "size": 116938,
-  "notes": "Actualización firmada de AG POS Android: historial filtrado, comprobantes de terminal y revisión de carritos suspendidos. Instalar entre ventas con autorización local."
+  "versionCode": 1200,
+  "versionName": "0.12.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.12.0/AGPOS-Android-stable.apk",
+  "sha256": "3cc7fb529165de5f5c70d77b80d99faa8ef016203318886ea0c817704c8ac4e8",
+  "size": 119342,
+  "notes": "Actualización firmada de AG POS Android: búsqueda y escaneo unificados, reconocimiento seguro de SKU y presentaciones, deshacer última unidad y catálogo más legible. Instalar entre ventas con autorización local."
 }
