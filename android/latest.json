@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 2000,
-  "versionName": "0.20.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.20.0/AGPOS-Android-stable.apk",
-  "sha256": "948822c8de15a3272a8c6636ad392df5abff7f8cb5f73b92d5ab2cb2730284fe",
-  "size": 151778,
-  "notes": "Actualización firmada: verificación previa de pagos externos, borradores protegidos ante cambios de política, avisos de permisos del HUB, titular del turno y traspaso de ventas suspendidas. Instalar entre ventas con autorización."
+  "versionCode": 2100,
+  "versionName": "0.21.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.21.0/AGPOS-Android-stable.apk",
+  "sha256": "a62ecb00becefcc72429fff420e4835355827da528e8a9b1132672e7a36a61df",
+  "size": 156610,
+  "notes": "Actualización firmada: conciliación conjunta de conteo físico sin ajustes masivos, reservas y cambios de inventario visibles, captura múltiple por presentación, búsqueda de partidas y evidencia de ajustes confirmados. Instalar entre ventas con autorización."
 }
