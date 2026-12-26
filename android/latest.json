@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 2100,
-  "versionName": "0.21.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.21.0/AGPOS-Android-stable.apk",
-  "sha256": "a62ecb00becefcc72429fff420e4835355827da528e8a9b1132672e7a36a61df",
-  "size": 156610,
-  "notes": "Actualización firmada: conciliación conjunta de conteo físico sin ajustes masivos, reservas y cambios de inventario visibles, captura múltiple por presentación, búsqueda de partidas y evidencia de ajustes confirmados. Instalar entre ventas con autorización."
+  "versionCode": 2200,
+  "versionName": "0.22.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.22.0/AGPOS-Android-stable.apk",
+  "sha256": "c78a708c5f8a5cc89c8c815122d45ac72e1348c2c4129ac83ddc9e02c59ae20c",
+  "size": 159822,
+  "notes": "Actualización firmada: reportes HUB de ventas brutas, devoluciones y netas, resumen de siete días, formas de pago y diferencias, historial parcial con rango y orden, exportación CSV y validación de consultas. Instalar entre ventas con autorización."
 }
