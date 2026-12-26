@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 1700,
-  "versionName": "0.17.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.17.0/AGPOS-Android-stable.apk",
-  "sha256": "7c27c8b3e6827ba8728b7fedb888a7a957395686968aef4e37d0d849c1141cd5",
-  "size": 143198,
-  "notes": "Actualización firmada: directorio avanzado de clientes, pedidos con búsqueda y escaneo por presentación, verificación de cantidades contra el HUB y revisión de tickets suspendidos. Instalar entre ventas con autorización."
+  "versionCode": 1800,
+  "versionName": "0.18.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.18.0/AGPOS-Android-stable.apk",
+  "sha256": "4b5d847e4c8ab3bf963e75d6c11bee822491f04f77b91c640f5ef6097907f7c0",
+  "size": 147014,
+  "notes": "Actualización firmada: centro de caja y recuperación, verificación detallada de comprobantes contra el pago original y búsqueda de partidas dentro del ticket. Instalar entre ventas con autorización."
 }
