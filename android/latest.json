@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 1800,
-  "versionName": "0.18.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.18.0/AGPOS-Android-stable.apk",
-  "sha256": "4b5d847e4c8ab3bf963e75d6c11bee822491f04f77b91c640f5ef6097907f7c0",
-  "size": 147014,
-  "notes": "Actualización firmada: centro de caja y recuperación, verificación detallada de comprobantes contra el pago original y búsqueda de partidas dentro del ticket. Instalar entre ventas con autorización."
+  "versionCode": 1900,
+  "versionName": "0.19.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.19.0/AGPOS-Android-stable.apk",
+  "sha256": "ef37f55ac373c38c769214770c9c4af9a7d0d2d08fc7a36b6c18d62a853c45e4",
+  "size": 149018,
+  "notes": "Actualización firmada: motor indexado de catálogo, preservación de la vista de venta, sincronización sin consultas ordinarias duplicadas y prioridad de red para el HUB sobre fotografías. Instalar entre ventas con autorización."
 }
