@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 2300,
-  "versionName": "0.23.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.23.0/AGPOS-Android-stable.apk",
-  "sha256": "30e64a2b744385ceb1670f52f9d8133427c796c67ccd21b1c530b6552e41812f",
-  "size": 162314,
-  "notes": "Actualización firmada: reconexión progresiva, caducidad de verificación, cancelación de consultas obsoletas, diagnóstico sin datos sensibles, vinculación y recuperación protegidas, validación del catálogo guardado. Instalar entre ventas con autorización."
+  "versionCode": 2400,
+  "versionName": "0.24.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.24.0/AGPOS-Android-stable.apk",
+  "sha256": "15ecea7493c96f96958f01d405d6c1c6722f942aedc0565215e67dc249a67103",
+  "size": 166334,
+  "notes": "Actualización firmada: validación operativa del HUB, terminal, catálogo, turno y almacenamiento sin ventas, diagnóstico compartible, prueba de captura sin ticket, lectura de códigos cortos y SKU exactos, validación estricta de precios. Instalar entre ventas con autorización."
 }
