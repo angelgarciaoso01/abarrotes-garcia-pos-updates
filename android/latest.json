@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 1900,
-  "versionName": "0.19.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.19.0/AGPOS-Android-stable.apk",
-  "sha256": "ef37f55ac373c38c769214770c9c4af9a7d0d2d08fc7a36b6c18d62a853c45e4",
-  "size": 149018,
-  "notes": "Actualización firmada: motor indexado de catálogo, preservación de la vista de venta, sincronización sin consultas ordinarias duplicadas y prioridad de red para el HUB sobre fotografías. Instalar entre ventas con autorización."
+  "versionCode": 2000,
+  "versionName": "0.20.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.20.0/AGPOS-Android-stable.apk",
+  "sha256": "948822c8de15a3272a8c6636ad392df5abff7f8cb5f73b92d5ab2cb2730284fe",
+  "size": 151778,
+  "notes": "Actualización firmada: verificación previa de pagos externos, borradores protegidos ante cambios de política, avisos de permisos del HUB, titular del turno y traspaso de ventas suspendidas. Instalar entre ventas con autorización."
 }
