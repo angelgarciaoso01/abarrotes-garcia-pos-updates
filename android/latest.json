@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 2701,
-  "versionName": "0.27.1",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.27.1/AGPOS-Android-stable.apk",
-  "sha256": "867c305be65c853f9764ebcde6e1df38be0fe80761310b9bda43731a76771317",
-  "size": 208937,
-  "notes": "Corrección del archivo del diseñador en Android; muestra de respaldo siempre visible, vista nativa asíncrona, formatos y deshacer, recuperación de diseño, último ticket confirmado y diagnóstico USB seguro. Instalar entre ventas con autorización."
+  "versionCode": 2800,
+  "versionName": "0.28.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.28.0/AGPOS-Android-stable.apk",
+  "sha256": "dd100f694d4887e80a47633015e52c27069d311899d9bda189e46050e71c64f0",
+  "size": 212625,
+  "notes": "Diseñador térmico con cuadrícula de puntos, ticket completo, zoom y vista ampliada; controles de márgenes en mm, deshacer/rehacer, respaldo local y regla de calibración sin venta. Conserva configuración y firma. Instalar entre ventas con autorización."
 }
