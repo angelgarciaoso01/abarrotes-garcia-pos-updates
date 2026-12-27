@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "channel": "android-acceptance",
+  "packageName": "mx.abarrotesgarcia.androidpos.stable",
+  "versionCode": 3200,
+  "versionName": "0.32.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.32.0/AGPOS-Android-stable.apk",
+  "sha256": "405c2852ee55a781d7fb4dd87a7311d3859ea84b67d21b9942bfb4c1b5245712",
+  "size": 246733,
+  "signerSha256": "e1f059d8cef46990755d9f0ba4882385e2f4ef4c4df590e23e92cfdaf7d78845",
+  "notes": "Aceptación física manual. No activar canal estable ni HUB piloto hasta superar gates productivos."
+}
