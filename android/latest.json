@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 2700,
-  "versionName": "0.27.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.27.0/AGPOS-Android-stable.apk",
-  "sha256": "9613b4d5d2b525d91565eb85eabb7defee430a1537cd55b2f815dfabbf5336a6",
-  "size": 204081,
-  "notes": "Simulador continuo de papel térmico con márgenes, guías, zoom, largo estimado y logo; prueba USB directa, diagnóstico de texto sin venta, compatibilidad de caracteres y avance final. Instalar entre ventas con autorización."
+  "versionCode": 2701,
+  "versionName": "0.27.1",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.27.1/AGPOS-Android-stable.apk",
+  "sha256": "867c305be65c853f9764ebcde6e1df38be0fe80761310b9bda43731a76771317",
+  "size": 208937,
+  "notes": "Corrección del archivo del diseñador en Android; muestra de respaldo siempre visible, vista nativa asíncrona, formatos y deshacer, recuperación de diseño, último ticket confirmado y diagnóstico USB seguro. Instalar entre ventas con autorización."
 }
