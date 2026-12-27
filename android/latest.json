@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 2500,
-  "versionName": "0.25.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.25.0/AGPOS-Android-stable.apk",
-  "sha256": "5cac0b0445c08b4bdb96043a21603057e4ce4c18d80beb192c05c0a67fdace9a",
-  "size": 170950,
-  "notes": "Ticket compacto, cantidad y precios visibles, búsqueda de partidas bajo demanda, seguimiento del último escaneo y rutas alternativas de actualización. Instalar entre ventas con autorización."
+  "versionCode": 2600,
+  "versionName": "0.26.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.26.0/AGPOS-Android-stable.apk",
+  "sha256": "39abc62a7b2b788407d23db039abfb1ed9532fc6779fb62b48d65f895e1344e5",
+  "size": 196797,
+  "notes": "Catálogo ordenado con nombres completos, fotos sincronizadas del HUB y vista compacta. Diseñador de tickets con logo, márgenes, espaciado, contenido y vista previa ESC/POS. Instalar entre ventas con autorización."
 }
