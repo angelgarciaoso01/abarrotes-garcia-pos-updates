@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 2401,
-  "versionName": "0.24.1",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.24.1/AGPOS-Android-stable.apk",
-  "sha256": "fc600caa683ed7ef8aaa86fa303e7e72a2cf96fb92399ee60e105b6ee08dbbb2",
-  "size": 166342,
-  "notes": "Actualización firmada: validación operativa del HUB, terminal, catálogo, turno y almacenamiento sin ventas, diagnóstico compartible, prueba de captura sin ticket, lectura de códigos cortos y SKU exactos, validación estricta de precios y reactivación de controles al concluir sincronización. Instalar entre ventas con autorización."
+  "versionCode": 2500,
+  "versionName": "0.25.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.25.0/AGPOS-Android-stable.apk",
+  "sha256": "5cac0b0445c08b4bdb96043a21603057e4ce4c18d80beb192c05c0a67fdace9a",
+  "size": 170950,
+  "notes": "Ticket compacto, cantidad y precios visibles, búsqueda de partidas bajo demanda, seguimiento del último escaneo y rutas alternativas de actualización. Instalar entre ventas con autorización."
 }
