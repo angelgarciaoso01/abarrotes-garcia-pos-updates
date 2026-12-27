@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 2600,
-  "versionName": "0.26.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.26.0/AGPOS-Android-stable.apk",
-  "sha256": "39abc62a7b2b788407d23db039abfb1ed9532fc6779fb62b48d65f895e1344e5",
-  "size": 196797,
-  "notes": "Catálogo ordenado con nombres completos, fotos sincronizadas del HUB y vista compacta. Diseñador de tickets con logo, márgenes, espaciado, contenido y vista previa ESC/POS. Instalar entre ventas con autorización."
+  "versionCode": 2700,
+  "versionName": "0.27.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.27.0/AGPOS-Android-stable.apk",
+  "sha256": "9613b4d5d2b525d91565eb85eabb7defee430a1537cd55b2f815dfabbf5336a6",
+  "size": 204081,
+  "notes": "Simulador continuo de papel térmico con márgenes, guías, zoom, largo estimado y logo; prueba USB directa, diagnóstico de texto sin venta, compatibilidad de caracteres y avance final. Instalar entre ventas con autorización."
 }
