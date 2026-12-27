@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 3000,
-  "versionName": "0.30.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.30.0/AGPOS-Android-stable.apk",
-  "sha256": "5be90db1f98ec2d31c860062b6b585c395bc39c60edd730061fe91a38a779888",
-  "size": 221981,
-  "notes": "Cobro compacto sin confirmación general redundante; PIN y comprobación externa requeridos por HUB. Dashboard con gráficas de datos reales de siete días. Calibración física de avance y corte; conserva configuración, firma y canal. Instalar entre ventas con autorización."
+  "versionCode": 3100,
+  "versionName": "0.31.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.31.0/AGPOS-Android-stable.apk",
+  "sha256": "5c8b2e3bbf1c3f0478785b561918044722e86e952e9cb17888e1b77793088a26",
+  "size": 224825,
+  "notes": "Editor contextual de partidas y venta fraccionaria por importe, cambio de presentación canónica, deshacer cambios no cobrados, tickets rápidos y búsqueda aproximada sin autoagregar. Cobro con sugerencias dinámicas; el HUB aún requiere PIN. Conserva configuración, firma, impresión y canal. Instalar entre ventas con autorización."
 }
