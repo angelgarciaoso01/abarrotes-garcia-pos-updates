@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 2800,
-  "versionName": "0.28.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.28.0/AGPOS-Android-stable.apk",
-  "sha256": "dd100f694d4887e80a47633015e52c27069d311899d9bda189e46050e71c64f0",
-  "size": 212625,
-  "notes": "Diseñador térmico con cuadrícula de puntos, ticket completo, zoom y vista ampliada; controles de márgenes en mm, deshacer/rehacer, respaldo local y regla de calibración sin venta. Conserva configuración y firma. Instalar entre ventas con autorización."
+  "versionCode": 2900,
+  "versionName": "0.29.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.29.0/AGPOS-Android-stable.apk",
+  "sha256": "d4f1f8e346308cfa16cfd8f73db823922b8f68d50bd9809817a67c35bc9f705e",
+  "size": 217065,
+  "notes": "Área de venta ampliada, menú desplegable, catálogo con cuatro vistas y categorías rápidas, ticket ajustable, teclado de efectivo, configuración agrupada y avance de seguridad térmico calibrable. Conserva configuración y firma. Instalar entre ventas con autorización."
 }
