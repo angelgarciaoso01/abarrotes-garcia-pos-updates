@@ -2,10 +2,10 @@
   "schema": 1,
   "channel": "android-stable",
   "packageName": "mx.abarrotesgarcia.androidpos.stable",
-  "versionCode": 3100,
-  "versionName": "0.31.0",
-  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.31.0/AGPOS-Android-stable.apk",
-  "sha256": "5c8b2e3bbf1c3f0478785b561918044722e86e952e9cb17888e1b77793088a26",
-  "size": 224825,
-  "notes": "Editor contextual de partidas y venta fraccionaria por importe, cambio de presentación canónica, deshacer cambios no cobrados, tickets rápidos y búsqueda aproximada sin autoagregar. Cobro con sugerencias dinámicas; el HUB aún requiere PIN. Conserva configuración, firma, impresión y canal. Instalar entre ventas con autorización."
+  "versionCode": 3200,
+  "versionName": "0.32.0",
+  "apkUrl": "https://github.com/angelgarciaoso01/abarrotes-garcia-pos-updates/releases/download/android-v0.32.0/AGPOS-Android-stable.apk",
+  "sha256": "405c2852ee55a781d7fb4dd87a7311d3859ea84b67d21b9942bfb4c1b5245712",
+  "size": 246733,
+  "notes": "0.32.0: editor, calculadora, atajos y sesiones comerciales seguras preparadas para HUB piloto. Propietario confirmó escáner, impresión y conservación de turno en ANDREW15. Sin cambio de firma ni paquete. El HUB actual conserva PIN por venta hasta activar el contrato autorizado. Instalar entre ventas sin desinstalar."
 }
